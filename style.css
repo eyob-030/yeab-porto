@@ -1,0 +1,59 @@
+* { transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease; box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:#fff; color:#000; }
+
+/* Navbar */
+.navbar { padding:.6rem 1rem; transition: background-color 0.25s ease; }
+#siteLogo { height:36px; width:auto; object-fit:contain; }
+.brand-text { font-weight:700; font-size:1rem; }
+.navbar-nav .nav-link { transition: color 0.2s ease; }
+.navbar-nav .nav-link:hover { color:#0d6efd!important; text-decoration: none; }
+
+/* Home */
+.home-photo-circle { 
+  width:100%; 
+  max-width:300px; 
+  height:auto; 
+  display:block; 
+  margin:0 auto; 
+  border-radius:50%; 
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+  transition:0.4s ease;       /* Smooth animation */
+  cursor:pointer;             /* Cursor changes on hover */
+}
+
+/* Hover Effect */
+.home-photo-circle:hover {
+  transform:scale(1.08);                    /* Slight zoom */
+  box-shadow:0 10px 25px rgba(0,0,0,0.25);  /* Stronger shadow */
+  filter:brightness(1.1);                   /* Slight glow */
+}
+
+
+/* Card images */
+.card-img-top { object-fit: cover; height:180px; }
+
+/* Responsive */
+@media(max-width:576px){ .home-photo-circle{ max-width:200px; } .card-img-top{ height:140px; } }
+
+/* Black mode */
+body.black-mode { background:#000; color:#fff; }
+body.black-mode .navbar, body.black-mode footer { background:#000;color:#fff; }
+body.black-mode .card { background:#0b0b0b;color:#fff;border:1px solid #222; }
+body.black-mode .btn-outline-secondary { border-color:rgba(255,255,255,.12); color:rgba(255,255,255,.9); }
+body.black-mode .text-primary { color:#66a9ff; }
+body.black-mode .lead { color:#d0d0d0; }
+body.black-mode a.nav-link{color:#fff!important;}
+
+/* White mode */
+body.white-mode { background:#fff; color:#000; }
+body.white-mode .navbar, body.white-mode footer { background:#fff;color:#000; }
+body.white-mode .card { background:#fff;color:#111;border:1px solid #e9e9e9; }
+body.white-mode .btn-outline-secondary { border-color:rgba(0,0,0,.12); color:rgba(0,0,0,.9); }
+body.white-mode .text-primary { color:#0d6efd; }
+body.white-mode .lead { color:#6c757d; }
+body.white-mode a.nav-link{color:#000!important;}
+
+/* Sections spacing */
+section{padding-top:3.5rem;padding-bottom:3.5rem;}
+#home{padding-top:5rem;padding-bottom:4rem;}
+.lead{margin-bottom:1rem;}
